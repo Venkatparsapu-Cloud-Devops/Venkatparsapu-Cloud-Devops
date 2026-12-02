@@ -12,7 +12,7 @@ I am passionate about cloud technologies, automation, CI/CD pipelines, infrastru
 
 | Category | Technologies |
 |---|---|
-| Cloud | AWS |
+| Cloud | AWS, Azure, GCP |
 | Operating Systems | Linux, Ubuntu, RedHat |
 | Version Control | Git, GitHub |
 | CI/CD | Jenkins, ArgoCD |
