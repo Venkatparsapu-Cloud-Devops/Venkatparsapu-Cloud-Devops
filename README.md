@@ -36,17 +36,6 @@ I am passionate about cloud technologies, automation, CI/CD pipelines, infrastru
 - Automating configuration management using Ansible.
 - Documenting real-world DevOps errors and solutions.
 
-## 🚀 My GitHub Projects
-
-- Linux & Shell Scripting Practice
-- Git and GitHub Commands
-- Jenkins CI/CD Pipeline Examples
-- Docker Practical Examples
-- Kubernetes Troubleshooting
-- Terraform Infrastructure Automation
-- AWS CLI Commands
-- Ansible Playbooks
-
 ## 🎯 Career Objective
 
 To continuously improve my DevOps and Cloud Engineering skills by building practical projects, implementing automation, and solving real-world infrastructure challenges.
